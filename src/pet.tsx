@@ -23,9 +23,10 @@ function createPlayer(onError) {
           audio.on("error", onError)
         }
         if (!audio.isStarted() && !audio.start()) return
-        if (!sounds.has(file)) sounds.set(file, await audio.loadSoundFile(file))
-        const sound = sounds.get(file)
-        if (sound !== null) audio.play(sound, { volume: 0.5 })
+        const sound = sounds.get(file) ?? (await audio.loadSoundFile(file))
+        if (sound === null) return
+        sounds.set(file, sound)
+        audio.play(sound, { volume: 0.5 })
       } catch (error) {
         onError(error)
       }
@@ -108,7 +109,7 @@ export async function setup(context) {
 
   let soundFailed = false
   const player = createPlayer((error) => {
-    // Without an audio device every click fails the same way, so say it once.
+    // Without an audio device every click fails the same way, so say it once until the next /pet.
     if (!soundFailed) warn(`Could not play the pet's sound: ${error.message}`)
     soundFailed = true
   })
@@ -119,6 +120,7 @@ export async function setup(context) {
   const colorway = () => (Object.hasOwn(pet().colorways, choice.colorway) ? choice.colorway : Object.keys(pet().colorways)[0])
 
   const choose = async () => {
+    soundFailed = false
     await reload()
     const selected = await context.ui.dialog.select({
       title: "Choose a pet",
