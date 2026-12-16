@@ -12,7 +12,7 @@ const binary = process.env.PETS_TEST_OPENCODE
 // The TUI needs a terminal, which util-linux's script provides.
 const skip = !binary || process.platform !== "linux"
 
-test("OpenCode loads the plugin, creates the pets folder, and shows the cat in the sidebar", { skip, timeout: 60_000 }, async () => {
+test("OpenCode loads the plugin, creates the pets folder, shows the cat, and switches to a dog that reacts to clicks", { skip, timeout: 240_000 }, async () => {
   const root = await mkdtemp(path.join(tmpdir(), "pets-opencode-"))
   const env = { ...process.env, HOME: root, PETS_TEST_API_KEY: "local-test", PETS_TEST_OPENCODE: binary, TERM: "xterm-256color" }
   delete env.OPENCODE_CONFIG_DIR
@@ -41,21 +41,50 @@ test("OpenCode loads the plugin, creates the pets folder, and shows the cat in t
   const terminal = spawn("script", ["-qec", command, "/dev/null"], { cwd: root, env })
   const exited = once(terminal, "exit")
   let output = ""
-  try {
-    await new Promise((resolve, reject) => {
-      const timeout = setTimeout(() => reject(Error(`No cat after 45 seconds:\n${stripVTControlCharacters(output).slice(-4000)}`)), 45_000)
-      const finish = (settle, value) => {
+  let check = () => {}
+  let clicking
+  terminal.stdout.on("data", (data) => {
+    output += data
+    check()
+  })
+  const screen = () => stripVTControlCharacters(output)
+  // Resolves when the pattern appears in what the TUI drew since the last send.
+  const shows = (pattern) =>
+    new Promise((resolve, reject) => {
+      const timeout = setTimeout(() => reject(Error(`No ${pattern} after 45 seconds:\n${screen().slice(-4000)}`)), 45_000)
+      check = () => {
+        if (!pattern.test(screen())) return
         clearTimeout(timeout)
-        settle(value)
+        resolve()
       }
-      terminal.stdout.on("data", (data) => {
-        output += data
-        if (/napping|exploring|sitting/.test(stripVTControlCharacters(output))) finish(resolve)
-      })
-      exited.then(([code]) => finish(reject, Error(`OpenCode exited: ${code}\n${stripVTControlCharacters(output)}`)), reject)
+      check()
+      exited.then(([code]) => {
+        clearTimeout(timeout)
+        reject(Error(`OpenCode exited: ${code}\n${screen()}`))
+      }, reject)
     })
+  const send = (keys) => {
+    output = ""
+    terminal.stdin.write(keys)
+  }
+  try {
+    await shows(/napping|exploring|sitting/)
+    send("/pet")
+    await shows(/Pick the sidebar pet/)
+    send("\r")
+    await shows(/Choose a pet/)
+    send("Husky")
+    await shows(/Husky/)
+    send("\r")
+    await shows(/wagging|on patrol|digging/)
+    // The pet is at the bottom of the sidebar, which fills the last 42 of the 180 columns.
+    const clicks = Array.from({ length: 12 }, (_, row) => `\x1b[<0;145;${45 - row}M\x1b[<0;145;${45 - row}m`).join("")
+    // A click is lost while the dialog is still closing, so keep clicking.
+    clicking = setInterval(() => terminal.stdin.write(clicks), 500)
+    await shows(/good dog!/)
     await access(path.join(config, "pets", "README.md"))
   } finally {
+    clearInterval(clicking)
     terminal.kill()
     await exited
     await rm(root, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 })
