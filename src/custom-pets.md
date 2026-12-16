@@ -76,6 +76,6 @@ Each action has these fields:
 | `move` | Optional. With `true`, the pet walks back and forth across the sidebar. |
 | `frames` | The animation, played in order and repeated. |
 
-A frame is a list of rows with one letter per pixel, and `.` is transparent. Draw the pet facing right; the plugin mirrors it when it walks left. All frames of a pet must be the same size, at most 38 pixels wide and 28 pixels high, with an even height. The built-in pets are 16x12.
+A frame is a list of rows with one letter per pixel, and `.` is transparent. Draw the pet facing right; the plugin mirrors it when it walks left. All frames of a pet must be the same size, at most 38 pixels wide and 28 pixels high, with an even height. The built-in pets are 16x12. A pet hides when the terminal has fewer rows than 18 plus half its height, so a 12-pixel pet needs 24 rows and a 28-pixel pet needs 32.
 
 A custom pet with the same file name as a built-in one replaces it: `cat.json`, `dog.json`, `alien.json`, `horse.json`, `knight.json`, `hamster.json` or `gecko.json`.
