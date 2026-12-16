@@ -1,7 +1,7 @@
 /** @jsxImportSource @opentui/solid */
 import { Audio } from "@opentui/core"
 import { onAnimationTick, useTerminalDimensions } from "@opentui/solid"
-import { createMemo, createSignal, Index, onCleanup, Show } from "solid-js"
+import { createEffect, createMemo, createSignal, Index, on, onCleanup, Show } from "solid-js"
 import { atTick, customFolder, loadPets, mirror, prepareFolder, start, step } from "./pets.js"
 
 function cell(colors, top, bottom) {
@@ -153,13 +153,18 @@ export async function setup(context) {
   }))
   context.ui.slot({
     prepend: "sidebar.footer",
-    render: () => (
-      <Show when={pet()} keyed>
-        {(current) => (
-          <Pet context={context} pet={current} colors={current.colorways[colorway()]} play={player.play} />
-        )}
-      </Show>
-    ),
+    render: () => {
+      // Another window can choose a custom pet that was added after this one read the folder. Tracking only the
+      // choice keeps a pet whose file is gone from reloading forever.
+      createEffect(on(() => choice.pet, (id) => { if (!pets().has(id)) reload() }))
+      return (
+        <Show when={pet()} keyed>
+          {(current) => (
+            <Pet context={context} pet={current} colors={current.colorways[colorway()]} play={player.play} />
+          )}
+        </Show>
+      )
+    },
   })
   return player.dispose
 }
