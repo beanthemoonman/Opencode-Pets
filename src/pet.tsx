@@ -50,7 +50,11 @@ function Pet(props) {
   onAnimationTick(
     () => (context.options.animate === false || !visible() ? undefined : action().fps),
     (_delta, ticks) => {
-      for (let i = 0; i < ticks; i++) setState((value) => step(pet, value))
+      // After a suspend, ticks covers the whole pause, so catch up in one update.
+      setState((value) => {
+        for (let i = 0; i < ticks; i++) value = step(pet, value)
+        return value
+      })
     },
   )
 
