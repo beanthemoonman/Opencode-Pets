@@ -1,0 +1,161 @@
+{
+  "name": "Knight",
+  "petted": "♥ at your service",
+  "sound": "knight.wav",
+  "colorways": {
+    "Crimson": { "s": "#b9c2cd", "t": "#747e8a", "k": "#171a20", "r": "#d63d3d", "b": "#9c2730", "y": "#e8bd48", "w": "#f2f6fa" },
+    "Azure": { "s": "#c5cedb", "t": "#73809a", "k": "#12182a", "r": "#3f82e0", "b": "#2a569f", "y": "#e6e9ef", "w": "#f2f6fa" },
+    "Black knight": { "s": "#5b5f6e", "t": "#3b3e4a", "k": "#ff6a3d", "r": "#8c4fd1", "b": "#33354a", "y": "#b08d3c", "w": "#cfd5e0" },
+    "Golden paladin": { "s": "#e7c05a", "t": "#a98230", "k": "#2d2110", "r": "#f5f5ef", "b": "#efe9d6", "y": "#4a9c78", "w": "#e9fbff" }
+  },
+  "actions": {
+    "guard": {
+      "labels": ["standing guard"],
+      "fps": 2,
+      "seconds": [6, 14],
+      "frames": [
+        [
+          ".....rr.........",
+          "....rrssss......",
+          "...rrssssss.....",
+          "....rskkkks.....",
+          ".....ssssss.....",
+          "......ssss......",
+          "....ssbbbbss....",
+          "...sssbbyyyyyy..",
+          "...ss.bbyrrrry..",
+          "......bbyrwwry..",
+          ".....ss.yrrrry..",
+          ".....tt..yyyy..."
+        ],
+        [
+          "....rr..........",
+          "...rrrssss......",
+          "....rssssss.....",
+          "....rskkkks.....",
+          ".....ssssss.....",
+          "......ssss......",
+          "....ssbbbbss....",
+          "...sssbbyyyyyy..",
+          "...ss.bbyrrrry..",
+          "......bbyrwwry..",
+          ".....ss.yrrrry..",
+          ".....tt..yyyy..."
+        ]
+      ]
+    },
+    "march": {
+      "labels": ["on a quest"],
+      "fps": 5,
+      "seconds": [4, 12],
+      "move": true,
+      "frames": [
+        [
+          ".....rr.........",
+          "....rrssss..w...",
+          "...rrssssss.w...",
+          "....rskkkks.w...",
+          ".....ssssss.w...",
+          "......ssss..w...",
+          "....ssbbbbssw...",
+          "...sssbyybsyyy..",
+          "...ss.bbbb.ss...",
+          "......bbbb......",
+          ".....ss..ss.....",
+          ".....tt..ttt...."
+        ],
+        [
+          ".....rr.........",
+          "....rrssss..w...",
+          "...rrssssss.w...",
+          "....rskkkks.w...",
+          ".....ssssss.w...",
+          "......ssss..w...",
+          "....ssbbbbssw...",
+          "...sssbyybsyyy..",
+          "...ss.bbbb.ss...",
+          "......bbbb......",
+          "......ssss......",
+          "......tttt......"
+        ]
+      ]
+    },
+    "swing": {
+      "labels": ["training"],
+      "fps": 6,
+      "seconds": [3, 8],
+      "frames": [
+        [
+          ".....rr.........",
+          "....rrssss..w...",
+          "...rrssssss.w...",
+          "....rskkkks.w...",
+          ".....ssssss.w...",
+          "......ssss..w...",
+          "....ssbbbbssw...",
+          "...sssbyybsyyy..",
+          "...ss.bbbb.ss...",
+          "......bbbb......",
+          ".....ss..ss.....",
+          ".....tt..ttt...."
+        ],
+        [
+          ".....rr.........",
+          "....rrssss......",
+          "...rrssssss....w",
+          "....rskkkks...w.",
+          ".....ssssss...w.",
+          "......ssss...w..",
+          "....ssbbbbssy...",
+          "...sssbyybsssy..",
+          "...ss.bbbb......",
+          "......bbbb......",
+          ".....ss..ss.....",
+          ".....tt..ttt...."
+        ],
+        [
+          ".....rr.........",
+          "....rrssss......",
+          "...rrssssss.....",
+          "....rskkkks.....",
+          ".....ssssss.....",
+          "......ssss......",
+          "....ssbbbbss.y..",
+          "...sssbyybsssyww",
+          "...ss.bbbb...y..",
+          "......bbbb......",
+          ".....ss..ss.....",
+          ".....tt..ttt...."
+        ],
+        [
+          ".....rr.........",
+          "....rrssss......",
+          "...rrssssss.....",
+          "....rskkkks.....",
+          ".....ssssss.....",
+          "......ssss......",
+          "....ssbbbbss....",
+          "...sssbyybsssy..",
+          "...ss.bbbb..y...",
+          "......bbbb...w..",
+          ".....ss..ss...w.",
+          ".....tt..ttt...w"
+        ],
+        [
+          ".....rr.........",
+          "....rrssss......",
+          "...rrssssss.....",
+          "....rskkkks.....",
+          ".....ssssss.....",
+          "......ssss......",
+          "....ssbbbbss.y..",
+          "...sssbyybsssyww",
+          "...ss.bbbb...y..",
+          "......bbbb......",
+          ".....ss..ss.....",
+          ".....tt..ttt...."
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "name": "Cat",
+  "petted": "♥ purring",
+  "sound": "cat.wav",
+  "colorways": {
+    "Orange tabby": { "o": "#e8954a", "d": "#b5652a", "w": "#fff1dc", "k": "#2b1d16", "p": "#f29aa5" },
+    "Tuxedo": { "o": "#4a4a57", "d": "#33333d", "w": "#f4f4f4", "k": "#b9e36b", "p": "#f29aa5" },
+    "Grey tabby": { "o": "#9aa3ad", "d": "#66707c", "w": "#eef1f4", "k": "#20262c", "p": "#e79aa8" },
+    "Siamese": { "o": "#ead9bd", "d": "#8a6a52", "w": "#fbf4e6", "k": "#3f86d6", "p": "#c98a86" }
+  },
+  "actions": {
+    "nap": {
+      "labels": ["napping z", "napping zz", "napping zzz"],
+      "fps": 1,
+      "seconds": [8, 20],
+      "frames": [
+        [
+          "................",
+          "................",
+          "................",
+          "................",
+          "................",
+          "...........o..o.",
+          "....ooooo..oooo.",
+          "..oodoodoooooooo",
+          ".ooodoodookkokko",
+          ".ooooooooooopooo",
+          ".ooooooooowwwww.",
+          "..wwdddooooooo.."
+        ]
+      ]
+    },
+    "walk": {
+      "labels": ["exploring"],
+      "fps": 6,
+      "seconds": [4, 12],
+      "move": true,
+      "frames": [
+        [
+          "...........o..o.",
+          "o..........oooo.",
+          "o.........oooooo",
+          "o.........okooko",
+          "oo........ooopoo",
+          ".oodoodoooowwww.",
+          "..odoodooooooo..",
+          "..ooooooooooww..",
+          "..oooooooooowo..",
+          "..oowwwwwwwooo..",
+          "..oo.oo..oo.oo..",
+          "..w...w..w...w.."
+        ],
+        [
+          "...........o..o.",
+          "o..........oooo.",
+          "o.........oooooo",
+          "o.........okooko",
+          "oo........ooopoo",
+          ".oodoodoooowwww.",
+          "..odoodooooooo..",
+          "..ooooooooooww..",
+          "..oooooooooowo..",
+          "..oowwwwwwwooo..",
+          "...ooo....ooo...",
+          "...w.w....w.w..."
+        ]
+      ]
+    },
+    "sit": {
+      "labels": ["sitting"],
+      "fps": 2,
+      "seconds": [5, 12],
+      "frames": [
+        [
+          "....o....o......",
+          "....oo..oo......",
+          "....oooooo......",
+          "....okooko......",
+          "....ooppoo......",
+          "....wwwwww......",
+          ".....oooo.......",
+          "....oooooo......",
+          "....oowwoo......",
+          "o...oowwoo......",
+          "oo..oowwoo......",
+          ".ooowwoowwo....."
+        ],
+        [
+          "....o....o......",
+          "....oo..oo......",
+          "....oooooo......",
+          "....odoodo......",
+          "....ooppoo......",
+          "....wwwwww......",
+          ".....oooo.......",
+          "....oooooo......",
+          "....oowwoo......",
+          "o...oowwoo......",
+          "oo..oowwoo......",
+          ".ooowwoowwo....."
+        ],
+        [
+          "....o....o......",
+          "....oo..oo......",
+          "....oooooo......",
+          "....okooko......",
+          "....ooppoo......",
+          "....wwwwww......",
+          ".....oooo.......",
+          "....oooooo......",
+          "....oowwoo......",
+          "o...oowwoo......",
+          "oo..oowwoo......",
+          ".ooowwoowwo....."
+        ],
+        [
+          "....o....o......",
+          "....oo..oo......",
+          "....oooooo......",
+          "....okooko......",
+          "....ooppoo......",
+          "....wwwwww......",
+          ".....oooo.......",
+          "....oooooo......",
+          "....oowwoo......",
+          "....oowwoo......",
+          "....oowwoo......",
+          "oooowwoowwo....."
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "name": "Dog",
+  "petted": "♥ good dog!",
+  "sound": "dog.wav",
+  "colorways": {
+    "Golden retriever": { "o": "#e0ac5b", "d": "#b9803a", "w": "#fbe7c2", "k": "#2a1c14", "p": "#f07f8f", "r": "#d8433b", "b": "#7a5236" },
+    "Chocolate lab": { "o": "#8a5a3c", "d": "#5f3b27", "w": "#b98763", "k": "#1d120c", "p": "#f07f8f", "r": "#3f9ad6", "b": "#a5825f" },
+    "Husky": { "o": "#7d8a99", "d": "#4f5b69", "w": "#f3f6f9", "k": "#1b232c", "p": "#f07f8f", "r": "#e0b13a", "b": "#7a5236" },
+    "Dalmatian": { "o": "#ecebe6", "d": "#4a4a50", "w": "#ffffff", "k": "#1c1c20", "p": "#f07f8f", "r": "#3fae6a", "b": "#7a5236" }
+  },
+  "actions": {
+    "wag": {
+      "labels": ["wagging"],
+      "fps": 5,
+      "seconds": [5, 12],
+      "frames": [
+        [
+          "................",
+          ".....oooooo.....",
+          "....ddoooodd....",
+          "...dddokokddd...",
+          "...ddoowwoodd...",
+          "...ddowkkwodd...",
+          ".....owppwo.....",
+          ".....rrrrrr.....",
+          "....oowwwwoo..o.",
+          "....oowwwwoo.oo.",
+          "....oowwwwoooo..",
+          "....wwoooowww..."
+        ],
+        [
+          "................",
+          ".....oooooo.....",
+          "....ddoooodd....",
+          "...dddokokddd...",
+          "...ddoowwoodd...",
+          "...ddowkkwodd...",
+          ".....owppwo.....",
+          ".....rrrrrr.....",
+          "....oowwwwoo....",
+          "....oowwwwoo....",
+          "....oowwwwoooooo",
+          "....wwoooowww..."
+        ]
+      ]
+    },
+    "trot": {
+      "labels": ["on patrol"],
+      "fps": 7,
+      "seconds": [4, 12],
+      "move": true,
+      "frames": [
+        [
+          "................",
+          "..........oooo..",
+          "o........ddookoo",
+          "oo.......ddooook",
+          ".o.......ddoowww",
+          ".ooooooooorrr...",
+          "..oooooooorrr...",
+          "..ooooooooowo...",
+          "..oooooooowwo...",
+          "..oowwwwwwwoo...",
+          "..oo.oo..oo.oo..",
+          "..w...w..w...w.."
+        ],
+        [
+          "................",
+          "..........oooo..",
+          ".o.......ddookoo",
+          ".oo......ddooook",
+          ".o.......ddoowww",
+          ".ooooooooorrr...",
+          "..oooooooorrr...",
+          "..ooooooooowo...",
+          "..oooooooowwo...",
+          "..oowwwwwwwoo...",
+          "...ooo....ooo...",
+          "...w.w....w.w..."
+        ]
+      ]
+    },
+    "dig": {
+      "labels": ["digging", "digging.", "digging..", "digging..."],
+      "fps": 5,
+      "seconds": [4, 9],
+      "frames": [
+        [
+          "..o.............",
+          "..oo............",
+          "...oo...........",
+          "..ooooo.........",
+          "..ooooooo.......",
+          "..oooooooddo....",
+          "..ooooooorddoo..",
+          "..oo..ooorddokoo",
+          "..oo...oo.ooooko",
+          "..oo...oo..www..",
+          "..oo....oo.bbb..",
+          "..ww....ww.bbbbb"
+        ],
+        [
+          "o...............",
+          "oo..............",
+          "..ooo...........",
+          "..ooooo.........",
+          "..ooooooo.......",
+          "..oooooooddo....",
+          "b.ooooooorddoo..",
+          "..oob.ooorddokoo",
+          "..oo....ooooooko",
+          "..oo....oo.www..",
+          "..oo...oo..bbb..",
+          "..ww.b.ww..bbbbb"
+        ]
+      ]
+    }
+  }
+}

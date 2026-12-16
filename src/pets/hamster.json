@@ -1,0 +1,161 @@
+{
+  "name": "Hamster",
+  "petted": "♥ squeaking",
+  "sound": "hamster.wav",
+  "colorways": {
+    "Golden": { "o": "#dd9a4e", "d": "#a86a34", "w": "#fff3e0", "k": "#1d130d", "p": "#f2a3a8", "y": "#c9a13b", "g": "#8d97a5", "r": "#e2574c" },
+    "Dwarf grey": { "o": "#8f949e", "d": "#5e636d", "w": "#f1f3f6", "k": "#15171b", "p": "#eaa6b0", "y": "#c9a13b", "g": "#7c8fb3", "r": "#f0c04c" },
+    "Cream": { "o": "#f0d9b0", "d": "#cfae7c", "w": "#fffaf0", "k": "#7a1f2b", "p": "#f2a3a8", "y": "#b98a2e", "g": "#8fae9a", "r": "#4fa37a" },
+    "Cinnamon": { "o": "#b8673f", "d": "#834326", "w": "#f6dcc6", "k": "#1d100a", "p": "#f2a3a8", "y": "#d9b64f", "g": "#a08fb8", "r": "#7a5fd0" }
+  },
+  "actions": {
+    "nibble": {
+      "labels": ["nibbling a seed"],
+      "fps": 4,
+      "seconds": [5, 12],
+      "frames": [
+        [
+          "................",
+          "...dd......dd...",
+          "...dpoooooopd...",
+          "...oooooooooo...",
+          "..ookooooookoo..",
+          "..oooowppwoooo..",
+          ".oowwwwyywwwwoo.",
+          ".oowwwpyypwwwoo.",
+          "..oowwwyywwwoo..",
+          "..oowwwwwwwwoo..",
+          "...oooooooooo...",
+          "....pp....pp...."
+        ],
+        [
+          "................",
+          "...dd......dd...",
+          "...dpoooooopd...",
+          "...oooooooooo...",
+          "..ookooooookoo..",
+          "..oooowppwoooo..",
+          ".ooowwwkkwwwooo.",
+          ".oowwwpyypwwwoo.",
+          "..oowwwyywwwoo..",
+          "..oowwwwwwwwoo..",
+          "...oooooooooo...",
+          "....pp....pp...."
+        ],
+        [
+          "................",
+          "...dd......dd...",
+          "...dpoooooopd...",
+          "...oooooooooo...",
+          "..ookooooookoo..",
+          ".oooowwppwwoooo.",
+          ".oowwwwyywwwwoo.",
+          ".oowwwpyypwwwoo.",
+          "..oowwwwwwwwoo..",
+          "..oowwwwwwwwoo..",
+          "...oooooooooo...",
+          "....pp....pp...."
+        ]
+      ]
+    },
+    "scurry": {
+      "labels": ["scurrying"],
+      "fps": 9,
+      "seconds": [2, 6],
+      "move": true,
+      "frames": [
+        [
+          "................",
+          "................",
+          "................",
+          "................",
+          "........dd.dd...",
+          "...ooooodpodpo..",
+          "..ooooooooooooo.",
+          ".oooooooooookooo",
+          ".ooooooooooooowp",
+          "poowwwwwwwwwwww.",
+          "..owwwwwwwwwww..",
+          "..pp..pp.pp..pp."
+        ],
+        [
+          "................",
+          "................",
+          "................",
+          "................",
+          "........dd.dd...",
+          "...ooooodpodpo..",
+          "..ooooooooooooo.",
+          ".oooooooooookooo",
+          ".ooooooooooooowp",
+          "poowwwwwwwwwwww.",
+          "..owwwwwwwwwww..",
+          "...pp.pp..pp.pp."
+        ]
+      ]
+    },
+    "wheel": {
+      "labels": ["running laps"],
+      "fps": 8,
+      "seconds": [5, 14],
+      "frames": [
+        [
+          ".....gggrrr.....",
+          "...gg......gg...",
+          "..gg........gg..",
+          "..r..........g..",
+          ".rr..........gg.",
+          ".r.......dd...g.",
+          ".g..oooooodo..r.",
+          ".gg.oooookoo.rr.",
+          "..gooooooowp.r..",
+          "..ggowwwwww.gg..",
+          "...ggp...p.gg...",
+          ".....rrrggg....."
+        ],
+        [
+          ".....grrrgg.....",
+          "...gg......gg...",
+          "..gg........gg..",
+          "..g..........g..",
+          ".gg..........rr.",
+          ".r.......dd...r.",
+          ".r..oooooodo..r.",
+          ".rr.oooookoo.gg.",
+          "..gooooooowp.g..",
+          "..ggowwwwww.gg..",
+          "...gg.p.p..gg...",
+          ".....ggrrrg....."
+        ],
+        [
+          ".....rrgggg.....",
+          "...rr......gr...",
+          "..gg........rr..",
+          "..g..........r..",
+          ".gg..........rg.",
+          ".g.......dd...g.",
+          ".g..oooooodo..g.",
+          ".gr.oooookoo.gg.",
+          "..rooooooowp.g..",
+          "..rrowwwwww.gg..",
+          "...rgp...p.rr...",
+          ".....ggggrr....."
+        ],
+        [
+          ".....gggggr.....",
+          "...rr......rr...",
+          "..rr........rg..",
+          "..r..........g..",
+          ".gg..........gg.",
+          ".g.......dd...g.",
+          ".g..oooooodo..g.",
+          ".gg.oooookoo.gg.",
+          "..gooooooowp.r..",
+          "..growwwwww.rr..",
+          "...rr.p.p..rr...",
+          ".....rggggg....."
+        ]
+      ]
+    }
+  }
+}

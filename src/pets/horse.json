@@ -1,0 +1,147 @@
+{
+  "name": "Horse",
+  "petted": "♥ nuzzling",
+  "sound": "horse.wav",
+  "colorways": {
+    "Bay": { "o": "#a5623a", "m": "#35241c", "k": "#1c1310", "w": "#d9b08c", "g": "#6fae4a" },
+    "Palomino": { "o": "#ddab5c", "m": "#fbf0d8", "k": "#4a3420", "w": "#f6ddb0", "g": "#6fae4a" },
+    "Dapple grey": { "o": "#a8afb8", "m": "#e8ebef", "k": "#2c3138", "w": "#d2d7dd", "g": "#6fae4a" },
+    "Midnight": { "o": "#4b4c63", "m": "#7f86c9", "k": "#c9cdf2", "w": "#6c6e8c", "g": "#6fae4a" }
+  },
+  "actions": {
+    "graze": {
+      "labels": ["grazing"],
+      "fps": 2,
+      "seconds": [6, 14],
+      "frames": [
+        [
+          "................",
+          "................",
+          "................",
+          ".m..............",
+          "mmoooooooomm....",
+          "m.ooooooooomm...",
+          "m.ooooooooooomm.",
+          "..oooooooooooomm",
+          "..oo.....oo.ooko",
+          "..oo.....oo..ooo",
+          "..oo.....oo..www",
+          "..kk.....kk.gggg"
+        ],
+        [
+          "................",
+          "................",
+          "................",
+          "................",
+          "mmoooooooomm....",
+          ".mooooooooomm...",
+          "m.ooooooooooomm.",
+          "..oooooooooooomm",
+          "..oo.....oo.ooko",
+          "..oo.....oo..ooo",
+          "..oo.....oo..www",
+          "..kk.....kk..ggg"
+        ],
+        [
+          "................",
+          "................",
+          "................",
+          ".m..............",
+          "mmoooooooomm....",
+          "m.ooooooooomm...",
+          "m.ooooooooooommm",
+          "..ooooooooooooko",
+          "..oo.....oo..ooo",
+          "..oo.....oo..www",
+          "..oo.....oo...g.",
+          "..kk.....kk..ggg"
+        ]
+      ]
+    },
+    "gallop": {
+      "labels": ["galloping"],
+      "fps": 9,
+      "seconds": [3, 8],
+      "move": true,
+      "frames": [
+        [
+          "..........m.o...",
+          ".........mmooo..",
+          "........mmookoo.",
+          "........mmoooooo",
+          ".......mmooo.oww",
+          "mm.....mmooo....",
+          ".moooooooooo....",
+          "m.oooooooooo....",
+          "m.oooooooooo....",
+          "..ooo...ooo.....",
+          ".oo.......oo....",
+          "k...........k..."
+        ],
+        [
+          "..........m.o...",
+          ".........mmooo..",
+          "........mmookoo.",
+          "........mmoooooo",
+          ".......mmooo.oww",
+          "m......mmooo....",
+          "mmoooooooooo....",
+          "..oooooooooo....",
+          "..oooooooooo....",
+          "..ooo....oo.....",
+          "...oo...oo......",
+          "..k.......k....."
+        ],
+        [
+          "..........m.o...",
+          ".........mmooo..",
+          "........mmookoo.",
+          "........mmoooooo",
+          ".......mmooo.oww",
+          ".......mmooo....",
+          "mmoooooooooo....",
+          "m.oooooooooo....",
+          "..oooooooooo....",
+          "...oo...oo......",
+          "....oo.oo.......",
+          ".....k.k........"
+        ]
+      ]
+    },
+    "rear": {
+      "labels": ["rearing up"],
+      "fps": 4,
+      "seconds": [2, 4],
+      "frames": [
+        [
+          ".........m.o....",
+          "........mmooo...",
+          ".......mmookoo..",
+          ".......mmoooooo.",
+          "......mmooo.oww.",
+          "......mooooo....",
+          ".....ooooooooook",
+          ".....ooooooo....",
+          "m...oooooo.oook.",
+          "mm.oooooo.......",
+          ".mmoo.oo........",
+          "...kk.kk........"
+        ],
+        [
+          ".........m.o....",
+          "........mmooo...",
+          ".......mmookoo..",
+          ".......mmoooooo.",
+          "......mmooo.oww.",
+          "......mooooo....",
+          ".....ooooooo....",
+          ".....ooooooooook",
+          "m...oooooo......",
+          "mm.ooooooooook..",
+          ".mmoo.oo........",
+          "...kk.kk........"
+        ]
+      ]
+    }
+  }
+}

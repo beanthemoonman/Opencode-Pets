@@ -1,17 +1,40 @@
 {
-  "name": "opencode-sidebar-cat",
+  "name": "opencode-pets",
   "version": "0.1.0",
-  "private": true,
+  "description": "Animated pixel-art pets for the OpenCode sidebar",
+  "license": "Beerware",
   "type": "module",
   "exports": {
-    "./tui": "./tui.tsx"
+    "./tui": "./src/tui.js"
   },
+  "files": [
+    "src",
+    "README.md"
+  ],
   "scripts": {
-    "test": "node --test cat.test.ts"
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.19.0"
   },
   "peerDependencies": {
-    "@opencode/plugin": ">=2.5.1",
-    "@opentui/solid": ">=0.9.0",
+    "@opencode/plugin": ">=2.4.6",
+    "@opentui/core": ">=0.9.13",
+    "@opentui/solid": ">=0.9.13",
     "solid-js": ">=1.9.0"
+  },
+  "peerDependenciesMeta": {
+    "@opencode/plugin": {
+      "optional": true
+    },
+    "@opentui/core": {
+      "optional": true
+    },
+    "@opentui/solid": {
+      "optional": true
+    },
+    "solid-js": {
+      "optional": true
+    }
   }
 }

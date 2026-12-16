@@ -1,0 +1,161 @@
+{
+  "name": "Gecko",
+  "petted": "♥ chirping",
+  "sound": "gecko.wav",
+  "colorways": {
+    "Leopard": { "g": "#f0c550", "s": "#5a4030", "l": "#fff0c9", "w": "#f7f4e4", "k": "#1d1611", "p": "#f2788c", "t": "#8b7f78" },
+    "Tokay": { "g": "#6f9fc4", "s": "#f0743e", "l": "#c7dcea", "w": "#f5e04f", "k": "#14202b", "p": "#f2788c", "t": "#7c7a80" },
+    "Day gecko": { "g": "#4fc95a", "s": "#e0443c", "l": "#c9f2b4", "w": "#f2fbe9", "k": "#10240f", "p": "#f58ba0", "t": "#9a8268" },
+    "Crested": { "g": "#c9744a", "s": "#f1d3a4", "l": "#ecb88e", "w": "#f3e7d3", "k": "#26130b", "p": "#f58ba0", "t": "#6f7b6c" }
+  },
+  "actions": {
+    "bask": {
+      "labels": ["basking"],
+      "fps": 1,
+      "seconds": [8, 18],
+      "frames": [
+        [
+          "................",
+          "................",
+          "................",
+          "................",
+          "gg........gggg..",
+          ".gg......gkkkggg",
+          "..gg.gsggggggggg",
+          "...ggggsggsggggg",
+          "....gsggggggll..",
+          ".....lllllll....",
+          "..tttttttttttt..",
+          ".tttttttttttttt."
+        ],
+        [
+          "................",
+          "................",
+          "................",
+          "................",
+          ".g........gggg..",
+          ".gg......gkkkggg",
+          "..gg.gsggggggggg",
+          "...ggggsggsggggg",
+          "....gsggggggll..",
+          ".....lllllll....",
+          "..tttttttttttt..",
+          ".tttttttttttttt."
+        ]
+      ]
+    },
+    "crawl": {
+      "labels": ["climbing about"],
+      "fps": 6,
+      "seconds": [3, 9],
+      "move": true,
+      "frames": [
+        [
+          "................",
+          "................",
+          "................",
+          "...........www..",
+          "gg........gwkwg.",
+          ".gg......ggwkwgg",
+          "..gg.gsggggggggg",
+          "...ggggsggsggggg",
+          "....gsggggggll..",
+          ".....lllllll....",
+          "...gg.....gg....",
+          "..g.g......g.g.."
+        ],
+        [
+          "................",
+          "................",
+          "................",
+          "...........www..",
+          ".g........gwkwg.",
+          "ggg......ggwkwgg",
+          "..gg.gsggggggggg",
+          "...ggggsggsggggg",
+          "....gsggggggll..",
+          ".....lllllll....",
+          "....gg...gg.....",
+          "....g.g.g.g....."
+        ]
+      ]
+    },
+    "lick": {
+      "labels": ["cleaning an eyeball"],
+      "fps": 4,
+      "seconds": [3, 7],
+      "frames": [
+        [
+          "................",
+          "....gggggggg....",
+          "..wwggsggsggww..",
+          ".wkkwggggggwkkw.",
+          ".wkkwggggggwkkw.",
+          "..wwggggggggww..",
+          "...ggsggggsgg...",
+          "....llllllll....",
+          ".....gllllg...gg",
+          ".g.g.gllllg.g.sg",
+          "..ggggllllgggggg",
+          ".g..ggslsgg.gsg."
+        ],
+        [
+          "................",
+          "....gggggggg....",
+          "..wwggsggsggww..",
+          ".wkkwggggggwkkw.",
+          ".wkkwggggggwkkw.",
+          "..wwggggggggww..",
+          "...ggsggggsgg...",
+          "....lllllppp....",
+          ".....gllllg...gg",
+          ".g.g.gllllg.g.sg",
+          "..ggggllllgggggg",
+          ".g..ggslsgg.gsg."
+        ],
+        [
+          "................",
+          "....gggggggg....",
+          "..wwggsggsggww..",
+          ".wkkwggggggwkkw.",
+          ".wkkwggggggwkkw.",
+          "..wwggggggggpp..",
+          "...ggsggggsppp..",
+          "....lllllppp....",
+          ".....gllllg...gg",
+          ".g.g.gllllg.g.sg",
+          "..ggggllllgggggg",
+          ".g..ggslsgg.gsg."
+        ],
+        [
+          "................",
+          "....gggggggg....",
+          "..wwggsggsggww..",
+          ".wkkwggggggwppw.",
+          ".wkkwggggggwppw.",
+          "..wwggggggggpp..",
+          "...ggsggggsppp..",
+          "....lllllppp....",
+          ".....gllllg...gg",
+          ".g.g.gllllg.g.sg",
+          "..ggggllllgggggg",
+          ".g..ggslsgg.gsg."
+        ],
+        [
+          "................",
+          "....gggggggg....",
+          "..wwggsggsgggg..",
+          ".wkkwgggggggggg.",
+          ".wkkwggggggkkkk.",
+          "..wwggggggggww..",
+          "...ggsggggsgg...",
+          "....llllllll....",
+          ".....gllllg...gg",
+          ".g.g.gllllg.g.sg",
+          "..ggggllllgggggg",
+          ".g..ggslsgg.gsg."
+        ]
+      ]
+    }
+  }
+}

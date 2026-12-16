@@ -1,0 +1,203 @@
+{
+  "name": "Alien",
+  "petted": "♥ bleep bloop",
+  "sound": "alien.wav",
+  "colorways": {
+    "Little green": { "g": "#7ed957", "k": "#14211a", "c": "#a9e4f5", "s": "#a9b1bd", "t": "#6d7685", "l": "#ffd84d", "m": "#ff5f7e", "y": "#f7f0a0" },
+    "Roswell grey": { "g": "#b7bcc6", "k": "#15161a", "c": "#c9d9e8", "s": "#6f7d8f", "t": "#4c5766", "l": "#6ff0ff", "m": "#4d8dff", "y": "#bdf3f7" },
+    "Venusian violet": { "g": "#b98af0", "k": "#1f1233", "c": "#f3c6f2", "s": "#d8b04c", "t": "#9b7a2e", "l": "#7dffb0", "m": "#ff8ad6", "y": "#e7c9ff" },
+    "Martian red": { "g": "#f0705a", "k": "#2b0d0a", "c": "#ffd9a8", "s": "#8f5f55", "t": "#66403a", "l": "#ffef7a", "m": "#59e0c5", "y": "#ffd0a0" }
+  },
+  "actions": {
+    "transmit": {
+      "labels": ["phoning home", "phoning home.", "phoning home..", "phoning home..."],
+      "fps": 3,
+      "seconds": [5, 12],
+      "frames": [
+        [
+          "....l......l....",
+          ".....g....g.....",
+          "....gggggggg....",
+          "...gggggggggg...",
+          "...gkkggggkkg...",
+          "...gkkkggkkkg...",
+          "....gggggggg....",
+          "......gggg......",
+          "....ggttttgg....",
+          "....g.ttmt.g....",
+          "......tttt......",
+          "......gg.gg....."
+        ],
+        [
+          "....m......m....",
+          ".....g....g.....",
+          "....gggggggg....",
+          "...gggggggggg...",
+          "...gkkggggkkg...",
+          "...gkkkggkkkg...",
+          "....gggggggg..g.",
+          "......gggg...g..",
+          "....ggttttggg...",
+          "....g.ttlt......",
+          "......tttt......",
+          "......gg.gg....."
+        ],
+        [
+          "....l......l....",
+          ".....g....g.....",
+          "....gggggggg....",
+          "...gggggggggg...",
+          "...gggggggggg...",
+          "...gkkkggkkkg...",
+          "....gggggggg....",
+          "......gggg......",
+          "....ggttttgg....",
+          "....g.ttmt.g....",
+          "......tttt......",
+          "......gg.gg....."
+        ],
+        [
+          "....m......m....",
+          ".....g....g.....",
+          "....gggggggg....",
+          "...gggggggggg...",
+          "...gkkggggkkg...",
+          "...gkkkggkkkg...",
+          "....gggggggg...g",
+          "......gggg...gg.",
+          "....ggttttggg...",
+          "....g.ttlt......",
+          "......tttt......",
+          "......gg.gg....."
+        ]
+      ]
+    },
+    "hover": {
+      "labels": ["hovering"],
+      "fps": 6,
+      "seconds": [5, 12],
+      "move": true,
+      "frames": [
+        [
+          "................",
+          "................",
+          ".......gg.......",
+          ".....cggggc.....",
+          "....cgkggkgc....",
+          "....cggggggc....",
+          "..ssssssssssss..",
+          ".slssmsslssmssl.",
+          "..ssssssssssss..",
+          ".....tttttt.....",
+          "................",
+          "................"
+        ],
+        [
+          "................",
+          "................",
+          ".......gg.......",
+          ".....cggggc.....",
+          "....cgkggkgc....",
+          "....cggggggc....",
+          "..ssssssssssss..",
+          ".smsslssmsslssm.",
+          "..ssssssssssss..",
+          ".....tttttt.....",
+          "................",
+          "................"
+        ],
+        [
+          "................",
+          "................",
+          "................",
+          ".......gg.......",
+          ".....cggggc.....",
+          "....cgkggkgc....",
+          "....cggggggc....",
+          "..ssssssssssss..",
+          ".slssmsslssmssl.",
+          "..ssssssssssss..",
+          ".....tttttt.....",
+          "................"
+        ],
+        [
+          "................",
+          "................",
+          "................",
+          ".......gg.......",
+          ".....cggggc.....",
+          "....cgkggkgc....",
+          "....cggggggc....",
+          "..ssssssssssss..",
+          ".smsslssmsslssm.",
+          "..ssssssssssss..",
+          ".....tttttt.....",
+          "................"
+        ]
+      ]
+    },
+    "abduct": {
+      "labels": ["collecting samples"],
+      "fps": 3,
+      "seconds": [4, 9],
+      "frames": [
+        [
+          ".......gg.......",
+          ".....cggggc.....",
+          "....cgkggkgc....",
+          "....cggggggc....",
+          "..ssssssssssss..",
+          ".slssmsslssmssl.",
+          "..ssssssssssss..",
+          "......yyyy......",
+          ".....yyyyyy.....",
+          ".....yyyyyy.....",
+          "....yyymmyyy....",
+          "....yymmmmyy...."
+        ],
+        [
+          ".......gg.......",
+          ".....cggggc.....",
+          "....cgkggkgc....",
+          "....cggggggc....",
+          "..ssssssssssss..",
+          ".smsslssmsslssm.",
+          "..ssssssssssss..",
+          "......yyyy......",
+          ".....yyyyyy.....",
+          ".....yymmyy.....",
+          "....yymmmmyy....",
+          "....yyyyyyyy...."
+        ],
+        [
+          ".......gg.......",
+          ".....cggggc.....",
+          "....cgkggkgc....",
+          "....cggggggc....",
+          "..ssssssssssss..",
+          ".slssmsslssmssl.",
+          "..ssssssssssss..",
+          "......ymmy......",
+          ".....ymmmmy.....",
+          ".....yyyyyy.....",
+          "....yyyyyyyy....",
+          "....yyyyyyyy...."
+        ],
+        [
+          ".......gg.......",
+          ".....cggggc.....",
+          "....cgkggkgc....",
+          "....cggggggc....",
+          "..ssssssssssss..",
+          ".smsslssmsslssm.",
+          "..ssssssssssss..",
+          "......mmmm......",
+          ".....yyyyyy.....",
+          ".....yyyyyy.....",
+          "....yyyyyyyy....",
+          "....yyyyyyyy...."
+        ]
+      ]
+    }
+  }
+}
