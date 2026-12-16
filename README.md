@@ -2,6 +2,8 @@
 
 Animated pixel-art pets for the OpenCode sidebar. Choose from seven pets with four colorways each, or add your own.
 
+![OpenCode session with an orange tabby cat sitting at the bottom of the sidebar](docs/assets/screenshot.png)
+
 | Pet | Colorways | Animations | Sound |
 | --- | --- | --- | --- |
 | Cat | Orange tabby, Tuxedo, Grey tabby, Siamese | Naps, explores, sits | Meow |
