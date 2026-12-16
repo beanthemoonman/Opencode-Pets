@@ -133,6 +133,7 @@ test("explains what is wrong with a pet file", () => {
     return () => parsePet(JSON.stringify(pet))
   }
   assert.doesNotThrow(broken(() => {}))
+  assert.equal(parsePet(`\uFEFF${JSON.stringify(blob())}`).name, "Blob")
   assert.throws(() => parsePet("null"), /JSON object/)
   assert.throws(broken((pet) => delete pet.name), /"name"/)
   assert.throws(broken((pet) => (pet.sound = "../../secret.wav")), /"sound"/)

@@ -35,7 +35,8 @@ const isText = (value) => typeof value === "string" && value.trim() !== ""
 const isList = (value) => Array.isArray(value) && value.length > 0
 
 export function parsePet(text) {
-  const pet = JSON.parse(text)
+  // Some Windows tools save UTF-8 with a byte order mark, which JSON.parse rejects.
+  const pet = JSON.parse(text.replace(/^\uFEFF/, ""))
   check(isObject(pet), "the file must contain a JSON object")
   check(isText(pet.name), '"name" must be text')
   check(isText(pet.petted), '"petted" must be text')
