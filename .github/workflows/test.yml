@@ -28,7 +28,6 @@ jobs:
         with:
           node-version: '22'
           cache: npm
-      - run: npm ci
       - name: Install OpenCode for integration tests
         run: npm install --global @opencode/cli@${{ matrix.opencode }}
       - name: Run unit and integration tests
