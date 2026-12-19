@@ -16,7 +16,7 @@ Animated pixel-art pets for the OpenCode sidebar. Choose from seven pets with fo
 
 ## Install locally
 
-Use OpenCode **2.2.3 through 2.5.x**. Add the plugin directory to `~/.config/opencode/cli.json`:
+Use OpenCode **2.2.3 through 2.6.x**. Add the plugin directory to `~/.config/opencode/cli.json`:
 
 ```json
 {
@@ -45,6 +45,6 @@ On startup the plugin creates `~/.config/opencode/pets` with a README that expla
 
 ## Verify
 
-Run `npm test` for the pet, file format, and folder tests. On Linux, set `PETS_TEST_OPENCODE` to the absolute path of the OpenCode executable to include the integration test, which starts the OpenCode TUI with an isolated config, waits for the cat to appear in the sidebar, then picks a dog with `/pet` and clicks it. CI runs both against OpenCode 2.2.3, 2.4.6 and 2.5.1 on every push, and against the latest release on every push and every Monday. A failure on the latest leg is an early warning and doesn't block merges.
+Run `npm test` for the pet, file format, and folder tests. On Linux, set `PETS_TEST_OPENCODE` to the absolute path of the OpenCode executable to include the integration test, which starts the OpenCode TUI with an isolated config, waits for the cat to appear in the sidebar, then picks a dog with `/pet` and clicks it. CI runs both against OpenCode 2.2.3, 2.4.6, 2.5.1 and 2.6.4 on every push, and against the latest release on every push and every Monday. A failure on the latest leg is an early warning and doesn't block merges.
 
 The sounds are generated. To change one, edit its recipe in `scripts/sounds.js` and run `node scripts/sounds.js`.
